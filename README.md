@@ -53,19 +53,12 @@ Heart Attack Prediction/
 
 ## 🚀 Cara Menjalankan Aplikasi
 
-### Prasyarat
-Pastikan sudah menginstall Python 3.8+ dan dependencies berikut:
-
-```bash
-pip install streamlit pandas numpy scikit-learn matplotlib seaborn
-```
-
 ### Menjalankan Dashboard
 ```bash
 streamlit run app.py
 ```
 
-Aplikasi akan terbuka di browser pada `http://localhost:8501`.
+Aplikasi akan terbuka di browser pada `https://heartattckprediction.streamlit.app`.
 
 ---
 
