@@ -55,7 +55,7 @@ Heart Attack Prediction/
 
 ### Menjalankan Dashboard
 ```bash
-streamlit run app.py
+https://heartattckprediction.streamlit.app
 ```
 
 Aplikasi akan terbuka di browser pada `https://heartattckprediction.streamlit.app`.
