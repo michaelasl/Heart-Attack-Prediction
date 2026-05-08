@@ -1,6 +1,6 @@
-# 🫀 Heart Attack Prediction - Kelompok 6
+# 🫀 Heart Attack Prediction 
 
-Proyek **Tugas Besar Data Mining** yang membangun sistem prediksi risiko serangan jantung menggunakan algoritma **Naive Bayes** dan **K-Means Clustering**, dilengkapi dengan dashboard interaktif berbasis Streamlit.
+Proyek **Data Mining** yang membangun sistem prediksi risiko serangan jantung menggunakan algoritma **Naive Bayes** dan **K-Means Clustering**, dilengkapi dengan dashboard interaktif berbasis Streamlit.
 
 ---
 
@@ -94,8 +94,3 @@ Aplikasi akan terbuka di browser pada `http://localhost:8501`.
 
 Aplikasi ini dibuat untuk tujuan **demonstrasi dan edukasi** dalam mata kuliah Data Mining. Hasil prediksi **tidak menggantikan diagnosis medis profesional**. Selalu konsultasikan kondisi kesehatan dengan dokter yang kompeten.
 
----
-
-## 👥 Tim
-
-**Kelompok 6** — Tugas Besar Data Mining
